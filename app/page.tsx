@@ -22,7 +22,6 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import FAQSection from './FAQSection';
 
 export default function LandingPage() {
   return (
@@ -62,12 +61,11 @@ export default function LandingPage() {
             Contato
           </Link>
         </nav>
-        <Button
-          href="https://explorador-universo-main.vercel.app/"
-          className="hidden md:flex bg-purple-600 hover:bg-purple-700 "
-        >
-          Experimente Grátis
-        </Button>
+        <Link href="https://explorador-universo-main.vercel.app/">
+          <Button className="hidden md:flex bg-purple-600 hover:bg-purple-700 ">
+            Experimente Grátis
+          </Button>
+        </Link>
       </header>
 
       {/* Hero Section */}
