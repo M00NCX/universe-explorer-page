@@ -538,6 +538,7 @@ export default function LandingPage() {
           </div>
           <div className="grid gap-8 md:grid-cols-2">
             <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+              <Image src="/campus.png" width="200" height="200" alt="md" />
               <h3 className="text-xl font-bold mb-2">
                 Campus Mobile: conheça os projetos finalistas da 13ª edição
               </h3>
@@ -554,6 +555,8 @@ export default function LandingPage() {
               </Link>
             </div>
             <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+              <Image src="/carlos.png" width="200" height="200" alt="md" />
+
               <h3 className="text-xl font-bold mb-2">
                 Equipe da Univasf é finalista na 13ª edição do Campus Mobile com
                 jogo educativo
@@ -571,6 +574,8 @@ export default function LandingPage() {
               </Link>
             </div>
             <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+              <Image src="/redevc.png" width="200" height="200" alt="md" />
+
               <h3 className="text-xl font-bold mb-2">
                 A equipe da Univasf, composta por Adryelle Thayne, José Henrique
                 e Rafael Hernanni, alcançou a final do Campus Mobile...
@@ -707,12 +712,12 @@ export default function LandingPage() {
       {/* Footer */}
       <footer className="w-full py-6 bg-black border-t border-purple-900">
         <div className="container px-4 md:px-6">
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-2">
             <div className="flex flex-col gap-2">
               <Link href="#" className="flex items-center gap-2">
                 <div className="relative h-8 w-8">
                   <Image
-                    src="/placeholder.svg?height=32&width=32"
+                    src="/placeholder-logo.svg?height=32&width=32"
                     alt="Logo Explorador do Universo"
                     fill
                     className="object-contain"
@@ -760,27 +765,6 @@ export default function LandingPage() {
                     <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                   </svg>
                   <span className="sr-only">Instagram</span>
-                </Button>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="h-8 w-8 text-gray-400 hover:text-white"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="h-4 w-4"
-                  >
-                    <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
-                  </svg>
-                  <span className="sr-only">Twitter</span>
                 </Button>
               </div>
             </div>
