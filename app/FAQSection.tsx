@@ -46,7 +46,7 @@ export default function FAQSection() {
           </p>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-2 lg:gap-12">
+        <div className="grid gap-6 lg:grid-cols-2 lg:gap-8">
           {faqs.map((faq, index) => (
             <div
               key={index}

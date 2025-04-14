@@ -89,17 +89,6 @@ export default function LandingPage() {
                   exoplanetas através de torneios e modo história.
                 </p>
               </div>
-              <div className="flex flex-col gap-2 min-[400px]:flex-row">
-                <Button className="bg-purple-600 hover:bg-purple-700">
-                  Saiba Mais <ChevronRight className="ml-2 h-4 w-4" />
-                </Button>
-                <Button
-                  variant="outline"
-                  className="border-purple-600 text-purple-400 hover:bg-purple-950/30"
-                >
-                  Para Escolas
-                </Button>
-              </div>
             </div>
             <div className="flex justify-center">
               <div className="relative h-[300px] w-[300px] sm:h-[400px] sm:w-[400px] lg:h-[500px] lg:w-[500px] border-4 border-purple-600 rounded-lg overflow-hidden pixel-border">
@@ -115,33 +104,10 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* O Universo na Ponta dos Seus Dedos Section */}
-      <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950/70 relative">
-        <div className="absolute inset-0 z-0 opacity-20">
-          <div className="stars-small"></div>
-        </div>
-        <div className="container px-4 md:px-6 relative z-10">
-          <div className="flex flex-col items-center justify-center space-y-4 text-center max-w-3xl mx-auto">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">
-              O Universo na Ponta dos Seus Dedos
-            </h2>
-            <p className="text-xl text-gray-300 md:text-2xl">
-              Explore, aprenda e descubra os segredos do cosmos com um jogo
-              interativo e educativo. Sua jornada pelo universo começa agora!
-            </p>
-            <div className="mt-6">
-              <Button className="bg-purple-600 hover:bg-purple-700 text-lg px-8 py-6 h-auto">
-                Comece Sua Exploração
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Features Section */}
       <section
         id="recursos"
-        className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-purple-950/70 to-black"
+        className="w-full py-8 md:py-18 lg:py-28 bg-gradient-to-b from-purple-950/70 to-black"
       >
         <div className="container px-4 md:px-6">
           <div className="flex flex-col items-center justify-center space-y-4 text-center">
@@ -199,7 +165,7 @@ export default function LandingPage() {
             </div>
             <div className="relative h-[300px] w-full sm:h-[400px] rounded-lg overflow-hidden pixel-border border-4 border-purple-600">
               <Image
-                src="/placeholder.svg?height=400&width=600"
+                src="/mis.png?height=400&width=600"
                 alt="Recursos do jogo"
                 fill
                 className="object-cover"
@@ -364,7 +330,7 @@ export default function LandingPage() {
           <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 items-center">
             <div className="relative h-[300px] w-full sm:h-[400px] rounded-lg overflow-hidden pixel-border border-4 border-purple-600">
               <Image
-                src="/placeholder.svg?height=400&width=600"
+                src="/sob.png?height=400&width=600"
                 alt="Sobre o Explorador do Universo"
                 fill
                 className="object-cover"
@@ -403,8 +369,8 @@ export default function LandingPage() {
               educação e da tecnologia.
             </p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 mt-12 items-center justify-items-center">
-            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-8 mt-8 items-center justify-items-center">
+            <div className="bg-white p-6 rounded-lg h-24 w-full flex items-center justify-center">
               <Image
                 src="/cm.png?height=80&width=160"
                 alt="Campus Mobile"
@@ -413,20 +379,10 @@ export default function LandingPage() {
                 className="object-contain"
               />
             </div>
-            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
+            <div className="bg-white p-6 rounded-lg h-24 w-full flex items-center justify-center">
               <Image
                 src="/uni.png?height=80&width=160"
                 alt="univasf"
-                width={160}
-                height={80}
-                className="object-contain"
-              />
-            </div>
-
-            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
-              <Image
-                src="/placeholder.svg?height=80&width=160"
-                alt="Logo Parceiro 4"
                 width={160}
                 height={80}
                 className="object-contain"
@@ -451,7 +407,7 @@ export default function LandingPage() {
               Universo
             </p>
           </div>
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="grid gap-8 md:grid-cols-3">
             <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
               <Image src="/campus.png" width="200" height="200" alt="md" />
               <h3 className="text-xl font-bold mb-2">
