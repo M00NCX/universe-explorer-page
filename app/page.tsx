@@ -81,8 +81,31 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* O Universo na Ponta dos Seus Dedos Section */}
+      <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950/70 relative">
+        <div className="absolute inset-0 z-0 opacity-20">
+          <div className="stars-small"></div>
+        </div>
+        <div className="container px-4 md:px-6 relative z-10">
+          <div className="flex flex-col items-center justify-center space-y-4 text-center max-w-3xl mx-auto">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">
+              O Universo na Ponta dos Seus Dedos
+            </h2>
+            <p className="text-xl text-gray-300 md:text-2xl">
+              Explore, aprenda e descubra os segredos do cosmos com um jogo interativo e educativo. Sua jornada pelo
+              universo começa agora!
+            </p>
+            <div className="mt-6">
+              <Button className="bg-purple-600 hover:bg-purple-700 text-lg px-8 py-6 h-auto">
+                Comece Sua Exploração
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Features Section */}
-      <section id="recursos" className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950">
+      <section id="recursos" className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-purple-950/70 to-black">
         <div className="container px-4 md:px-6">
           <div className="flex flex-col items-center justify-center space-y-4 text-center">
             <div className="space-y-2">
@@ -132,6 +155,64 @@ export default function LandingPage() {
             </div>
             <div className="relative h-[300px] w-full sm:h-[400px] rounded-lg overflow-hidden pixel-border border-4 border-purple-600">
               <Image src="/placeholder.svg?height=400&width=600" alt="Recursos do jogo" fill className="object-cover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950/50 relative">
+        <div className="absolute inset-0 z-0 opacity-10">
+          <div className="stars-medium"></div>
+        </div>
+        <div className="container px-4 md:px-6 relative z-10">
+          <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-white">
+              Por que Explorar o Universo Conosco?
+            </h2>
+          </div>
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="flex flex-col items-center text-center p-4 rounded-lg bg-purple-900/20 border border-purple-600/30 hover:bg-purple-900/30 transition-colors">
+              <div className="text-4xl mb-4">🌌</div>
+              <h3 className="text-xl font-bold mb-2">Descubra Novos Exoplanetas</h3>
+              <p className="text-gray-300">
+                Explore sistemas estelares reais e aprenda sobre exoplanetas usando dados científicos.
+              </p>
+            </div>
+            <div className="flex flex-col items-center text-center p-4 rounded-lg bg-purple-900/20 border border-purple-600/30 hover:bg-purple-900/30 transition-colors">
+              <div className="text-4xl mb-4">🕹️</div>
+              <h3 className="text-xl font-bold mb-2">Gameplay Interativo e Gamificado</h3>
+              <p className="text-gray-300">
+                Aprenda resolvendo desafios e completando missões enquanto se torna um verdadeiro explorador do espaço!
+              </p>
+            </div>
+            <div className="flex flex-col items-center text-center p-4 rounded-lg bg-purple-900/20 border border-purple-600/30 hover:bg-purple-900/30 transition-colors">
+              <div className="text-4xl mb-4">📚</div>
+              <h3 className="text-xl font-bold mb-2">Ciência Acessível para Todos</h3>
+              <p className="text-gray-300">
+                Conteúdo baseado em descobertas reais, adaptado para estudantes, professores e curiosos.
+              </p>
+            </div>
+            <div className="flex flex-col items-center text-center p-4 rounded-lg bg-purple-900/20 border border-purple-600/30 hover:bg-purple-900/30 transition-colors">
+              <div className="text-4xl mb-4">🚀</div>
+              <h3 className="text-xl font-bold mb-2">Experiência Educativa Imersiva</h3>
+              <p className="text-gray-300">
+                Storytelling envolvente e pixel art nostálgico para tornar o aprendizado divertido.
+              </p>
+            </div>
+            <div className="flex flex-col items-center text-center p-4 rounded-lg bg-purple-900/20 border border-purple-600/30 hover:bg-purple-900/30 transition-colors">
+              <div className="text-4xl mb-4">🛰️</div>
+              <h3 className="text-xl font-bold mb-2">Tecnologia Baseada em Dados Reais</h3>
+              <p className="text-gray-300">
+                Simulações 3D, aprendizado interativo e visualizações inspiradas por missões da NASA.
+              </p>
+            </div>
+            <div className="flex flex-col items-center text-center p-4 rounded-lg bg-purple-900/20 border border-purple-600/30 hover:bg-purple-900/30 transition-colors">
+              <div className="text-4xl mb-4">🎯</div>
+              <h3 className="text-xl font-bold mb-2">Missões e Desafios Científicos</h3>
+              <p className="text-gray-300">
+                Teste seus conhecimentos completando desafios astronômicos e desbloqueando descobertas incríveis.
+              </p>
             </div>
           </div>
         </div>
@@ -193,6 +274,186 @@ export default function LandingPage() {
                 </p>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section
+        id="sobre"
+        className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950/70 relative"
+      >
+        <div className="absolute inset-0 z-0 opacity-20">
+          <div className="stars-large"></div>
+        </div>
+        <div className="container px-4 md:px-6 relative z-10">
+          <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 items-center">
+            <div className="relative h-[300px] w-full sm:h-[400px] rounded-lg overflow-hidden pixel-border border-4 border-purple-600">
+              <Image
+                src="/placeholder.svg?height=400&width=600"
+                alt="Sobre o Explorador do Universo"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="flex flex-col justify-center space-y-4">
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-white">
+                Sobre o Explorador do Universo
+              </h2>
+              <p className="text-gray-300">
+                Criado por apaixonados por ciência e tecnologia, o Explorador do Universo transforma o aprendizado da
+                astronomia em uma experiência gamificada e imersiva. Desde o NASA Space Apps até a Campus Mobile,
+                estamos levando o conhecimento além das fronteiras!
+              </p>
+              <p className="text-gray-300">
+                Se você é estudante, educador ou entusiasta da astronomia, este jogo é para você! Nosso objetivo é
+                democratizar o ensino da ciência e inspirar a próxima geração de exploradores espaciais.
+              </p>
+              <div className="flex flex-col gap-2 min-[400px]:flex-row">
+                <Button className="bg-purple-600 hover:bg-purple-700">Nossa História</Button>
+                <Button variant="outline" className="border-purple-600 text-purple-400 hover:bg-purple-950/30">
+                  Equipe
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Partners Section */}
+      <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-purple-950/70 to-black">
+        <div className="container px-4 md:px-6">
+          <div className="flex flex-col items-center justify-center space-y-4 text-center">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-white">
+              Parceiros que apoiam nossa jornada 🚀
+            </h2>
+            <p className="max-w-[900px] text-gray-300 md:text-xl/relaxed">
+              Contamos com o apoio de instituições que acreditam no poder da educação e da tecnologia.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 mt-12 items-center justify-items-center">
+            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
+              <Image
+                src="/placeholder.svg?height=80&width=160"
+                alt="Logo Parceiro 1"
+                width={160}
+                height={80}
+                className="object-contain"
+              />
+            </div>
+            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
+              <Image
+                src="/placeholder.svg?height=80&width=160"
+                alt="Logo Parceiro 2"
+                width={160}
+                height={80}
+                className="object-contain"
+              />
+            </div>
+            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
+              <Image
+                src="/placeholder.svg?height=80&width=160"
+                alt="Logo Parceiro 3"
+                width={160}
+                height={80}
+                className="object-contain"
+              />
+            </div>
+            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
+              <Image
+                src="/placeholder.svg?height=80&width=160"
+                alt="Logo Parceiro 4"
+                width={160}
+                height={80}
+                className="object-contain"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section id="faq" className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950/50">
+        <div className="container px-4 md:px-6">
+          <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-white">FAQ</h2>
+            <p className="max-w-[700px] text-gray-300 md:text-xl/relaxed">
+              Perguntas frequentes sobre o Explorador do Universo
+            </p>
+          </div>
+          <div className="grid gap-6 lg:grid-cols-2 lg:gap-12">
+            <div className="space-y-6">
+              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+                <h3 className="text-xl font-bold mb-2">Inovação no Ensino de Ciências</h3>
+                <p className="text-gray-300">
+                  O Explorador do Universo utiliza tecnologias inovadoras para tornar o aprendizado de ciências mais
+                  acessível e envolvente. Através de visualizações interativas e simulações baseadas em dados reais,
+                  transformamos conceitos complexos em experiências intuitivas.
+                </p>
+              </div>
+              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+                <h3 className="text-xl font-bold mb-2">Gamificação para Engajamento</h3>
+                <p className="text-gray-300">
+                  Utilizamos elementos de jogos como missões, conquistas e competições para aumentar o engajamento dos
+                  estudantes. Nossa abordagem gamificada torna o aprendizado mais divertido e motivador, incentivando a
+                  exploração contínua do conteúdo.
+                </p>
+              </div>
+            </div>
+            <div className="space-y-6">
+              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+                <h3 className="text-xl font-bold mb-2">Solução Educacional para Escolas e Editoras</h3>
+                <p className="text-gray-300">
+                  Oferecemos uma plataforma completa que pode ser integrada ao currículo escolar, com relatórios de
+                  desempenho, material de apoio para professores e conteúdo alinhado com a BNCC. Para editoras,
+                  disponibilizamos oportunidades de parceria para desenvolvimento de conteúdo digital complementar.
+                </p>
+              </div>
+              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+                <h3 className="text-xl font-bold mb-2">Para Quem é o Explorador do Universo?</h3>
+                <p className="text-gray-300">
+                  Nosso jogo é ideal para estudantes do ensino fundamental e médio, educadores que buscam recursos
+                  inovadores para suas aulas, e entusiastas da astronomia de todas as idades. Desenvolvemos o conteúdo
+                  para ser acessível e envolvente para diferentes níveis de conhecimento.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Media Section */}
+      <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-purple-950/50 to-black">
+        <div className="container px-4 md:px-6">
+          <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-white">Na Mídia</h2>
+            <p className="max-w-[700px] text-gray-300 md:text-xl/relaxed">
+              Confira algumas matérias e reportagens sobre o Explorador do Universo
+            </p>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2">
+            <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+              <h3 className="text-xl font-bold mb-2">Campus Mobile: conheça os projetos finalistas da 13ª edição</h3>
+              <p className="text-gray-300 mb-4">
+                Nosso projeto foi finalista da 13ª edição do Campus Mobile na categoria Educação, destacando como usamos
+                a tecnologia para ensinar sobre exoplanetas.
+              </p>
+              <Link href="#" className="inline-flex items-center text-purple-400 hover:text-purple-300">
+                Leia a matéria <ChevronRight className="ml-1 h-4 w-4" />
+              </Link>
+            </div>
+            <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
+              <h3 className="text-xl font-bold mb-2">
+                Equipe da Univasf é finalista na 13ª edição do Campus Mobile com jogo educativo
+              </h3>
+              <p className="text-gray-300 mb-4">
+                O projeto tem como objetivo ensinar ciências e astronomia para crianças do ensino fundamental ao ensino
+                médio de forma interativa e divertida. Confira a matéria completa!
+              </p>
+              <Link href="#" className="inline-flex items-center text-purple-400 hover:text-purple-300">
+                Leia a matéria <ChevronRight className="ml-1 h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
