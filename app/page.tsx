@@ -1,3 +1,5 @@
+import FAQSection from './FAQSection';
+
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -20,6 +22,7 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import FAQSection from './FAQSection';
 
 export default function LandingPage() {
   return (
@@ -29,7 +32,7 @@ export default function LandingPage() {
         <Link href="#" className="flex items-center gap-2">
           <div className="relative h-10 w-10">
             <Image
-              src="/placeholder.svg?height=40&width=40"
+              src="/placeholder-logo.svg?height=40&width=40"
               alt="Logo Explorador do Universo"
               fill
               className="object-contain"
@@ -161,7 +164,7 @@ export default function LandingPage() {
             <div className="grid gap-6">
               <Card className="bg-purple-900/30 border-purple-600">
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-2">
+                  <CardTitle className="flex items-center gap-2 text-yellow-400">
                     <Trophy className="h-5 w-5 text-yellow-400" />
                     Modo Torneio
                   </CardTitle>
@@ -179,7 +182,7 @@ export default function LandingPage() {
               </Card>
               <Card className="bg-purple-900/30 border-purple-600">
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-2">
+                  <CardTitle className="flex items-center gap-2 text-green-400">
                     <BookOpen className="h-5 w-5 text-green-400" />
                     Modo História
                   </CardTitle>
@@ -304,7 +307,7 @@ export default function LandingPage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-12">
             <Card className="bg-blue-900/30 border-blue-600">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2">
+                <CardTitle className="flex items-center gap-2 text-blue-400">
                   <Users className="h-5 w-5 text-blue-400" />
                   Alunos
                 </CardTitle>
@@ -319,7 +322,7 @@ export default function LandingPage() {
             </Card>
             <Card className="bg-green-900/30 border-green-600">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2">
+                <CardTitle className="flex items-center gap-2 text-green-400">
                   <School className="h-5 w-5 text-green-400" />
                   Escolas
                 </CardTitle>
@@ -334,7 +337,7 @@ export default function LandingPage() {
             </Card>
             <Card className="bg-yellow-900/30 border-yellow-600 sm:col-span-2 lg:col-span-1">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2">
+                <CardTitle className="flex items-center gap-2 text-yellow-400">
                   <BookOpen className="h-5 w-5 text-yellow-400" />
                   Editoras
                 </CardTitle>
@@ -385,17 +388,6 @@ export default function LandingPage() {
                 jogo é para você! Nosso objetivo é democratizar o ensino da
                 ciência e inspirar a próxima geração de exploradores espaciais.
               </p>
-              <div className="flex flex-col gap-2 min-[400px]:flex-row">
-                <Button className="bg-purple-600 hover:bg-purple-700">
-                  Nossa História
-                </Button>
-                <Button
-                  variant="outline"
-                  className="border-purple-600 text-purple-400 hover:bg-purple-950/30"
-                >
-                  Equipe
-                </Button>
-              </div>
             </div>
           </div>
         </div>
@@ -416,8 +408,8 @@ export default function LandingPage() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 mt-12 items-center justify-items-center">
             <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
               <Image
-                src="/placeholder.svg?height=80&width=160"
-                alt="Logo Parceiro 1"
+                src="/cm.png?height=80&width=160"
+                alt="Campus Mobile"
                 width={160}
                 height={80}
                 className="object-contain"
@@ -425,22 +417,14 @@ export default function LandingPage() {
             </div>
             <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
               <Image
-                src="/placeholder.svg?height=80&width=160"
-                alt="Logo Parceiro 2"
+                src="/uni.png?height=80&width=160"
+                alt="univasf"
                 width={160}
                 height={80}
                 className="object-contain"
               />
             </div>
-            <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
-              <Image
-                src="/placeholder.svg?height=80&width=160"
-                alt="Logo Parceiro 3"
-                width={160}
-                height={80}
-                className="object-contain"
-              />
-            </div>
+
             <div className="bg-white/10 p-6 rounded-lg h-24 w-full flex items-center justify-center">
               <Image
                 src="/placeholder.svg?height=80&width=160"
@@ -455,74 +439,7 @@ export default function LandingPage() {
       </section>
 
       {/* FAQ Section */}
-      <section
-        id="faq"
-        className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-black to-purple-950/50"
-      >
-        <div className="container px-4 md:px-6">
-          <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-white">
-              FAQ
-            </h2>
-            <p className="max-w-[700px] text-gray-300 md:text-xl/relaxed">
-              Perguntas frequentes sobre o Explorador do Universo
-            </p>
-          </div>
-          <div className="grid gap-6 lg:grid-cols-2 lg:gap-12">
-            <div className="space-y-6">
-              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
-                <h3 className="text-xl font-bold mb-2">
-                  Inovação no Ensino de Ciências
-                </h3>
-                <p className="text-gray-300">
-                  O Explorador do Universo utiliza tecnologias inovadoras para
-                  tornar o aprendizado de ciências mais acessível e envolvente.
-                  Através de visualizações interativas e simulações baseadas em
-                  dados reais, transformamos conceitos complexos em experiências
-                  intuitivas.
-                </p>
-              </div>
-              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
-                <h3 className="text-xl font-bold mb-2">
-                  Gamificação para Engajamento
-                </h3>
-                <p className="text-gray-300">
-                  Utilizamos elementos de jogos como missões, conquistas e
-                  competições para aumentar o engajamento dos estudantes. Nossa
-                  abordagem gamificada torna o aprendizado mais divertido e
-                  motivador, incentivando a exploração contínua do conteúdo.
-                </p>
-              </div>
-            </div>
-            <div className="space-y-6">
-              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
-                <h3 className="text-xl font-bold mb-2">
-                  Solução Educacional para Escolas e Editoras
-                </h3>
-                <p className="text-gray-300">
-                  Oferecemos uma plataforma completa que pode ser integrada ao
-                  currículo escolar, com relatórios de desempenho, material de
-                  apoio para professores e conteúdo alinhado com a BNCC. Para
-                  editoras, disponibilizamos oportunidades de parceria para
-                  desenvolvimento de conteúdo digital complementar.
-                </p>
-              </div>
-              <div className="bg-purple-900/20 border border-purple-600/30 p-6 rounded-lg">
-                <h3 className="text-xl font-bold mb-2">
-                  Para Quem é o Explorador do Universo?
-                </h3>
-                <p className="text-gray-300">
-                  Nosso jogo é ideal para estudantes do ensino fundamental e
-                  médio, educadores que buscam recursos inovadores para suas
-                  aulas, e entusiastas da astronomia de todas as idades.
-                  Desenvolvemos o conteúdo para ser acessível e envolvente para
-                  diferentes níveis de conhecimento.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <FAQSection />
 
       {/* Media Section */}
       <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-purple-950/50 to-black">
